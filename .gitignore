@@ -1,0 +1,22 @@
+# 覆盖全局 ~/.gitignore_global 中对 .gitignore 的忽略，确保本文件可入库
+!.gitignore
+
+# 构建产物（build.sh 输出，含 BarHider.app、历史 previous 包及临时 .build.* 目录）
+dist/
+
+# 由 Scripts/make_icon.swift + iconutil 自动生成的应用图标
+Resources/AppIcon.icns
+
+# macOS 系统文件
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift 编译 / SwiftPM 缓存
+.build/
+.swiftpm/
+*.swiftmodule
+*.swiftdoc
+*.o
+*.dSYM/
